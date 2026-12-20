@@ -1,6 +1,6 @@
 # Tempext AI Scoop Bucket
 
-Official [Scoop](https://scoop.sh) bucket for [Tempext AI](https://github.com/tempextAI) Windows releases.
+[Scoop](https://scoop.sh) bucket for [Tempext AI](https://github.com/tempextAI) Windows releases.
 
 ## Install WirePulse
 
@@ -14,4 +14,4 @@ wirepulse --doctor --offline
 
 | Manifest | Version | License | Description |
 | --- | --- | --- | --- |
-| [`wirepulse`](https://github.com/tempextAI/wirepulse) | `1.0.0` | `Apache-2.0` | Terminal internet speed and connection quality instrument |
+| [`wirepulse`](https://github.com/tempextAI/wirepulse) | `1.0.0` | `Apache-2.0` | Terminal internet speed and connection quality tool |
